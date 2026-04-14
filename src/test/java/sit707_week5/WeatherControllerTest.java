@@ -54,13 +54,13 @@ public class WeatherControllerTest {
 
     @Test
     public void testStudentIdentity() {
-        String studentId = "225139402";   // replace if needed
+        String studentId = "225139402";  
         Assert.assertNotNull("Student ID is null", studentId);
     }
 
     @Test
     public void testStudentName() {
-        String studentName = "Manshant Singh";   // replace if needed
+        String studentName = "Manshant Singh";   
         Assert.assertNotNull("Student name is null", studentName);
     }
 
